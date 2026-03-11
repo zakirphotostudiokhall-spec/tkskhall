@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Excellence Academy | Building Future Leaders</title>
+    <meta name="description" content="A prestigious educational institution offering quality education from Playgroup to Class 10. Join us for a brighter future.">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>ST. EXCELLENCE</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#academics">Academics</a></li>
+                <li><a href="#admissions">Admissions</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#admissions" class="btn btn-primary">Apply Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="container hero-content fade-in">
+            <h1>Igniting Minds, Inspiring Futures</h1>
+            <p>Empowering children from Playgroup to Class 10 with holistic education and character building in a modern, safe environment.</p>
+            <div class="hero-btns">
+                <a href="#admissions" class="btn btn-primary">Online Admission</a>
+                <a href="#academics" class="btn btn-outline" style="background: white; margin-left: 15px;">Explore Programs</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card glass">
+                    <i class="fas fa-microscope"></i>
+                    <h3>Modern Labs</h3>
+                    <p>State-of-the-art science and computer laboratories for practical learning.</p>
+                </div>
+                <div class="feature-card glass">
+                    <i class="fas fa-book-reader"></i>
+                    <h3>Rich Library</h3>
+                    <p>A vast collection of books and digital resources to foster a love for reading.</p>
+                </div>
+                <div class="feature-card glass">
+                    <i class="fas fa-running"></i>
+                    <h3>Sports Complex</h3>
+                    <p>Comprehensive sports programs focusing on physical fitness and teamwork.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academics Section -->
+    <section class="section" id="academics" style="background: var(--bg-white);">
+        <div class="container" style="text-align: center;">
+            <h2 style="margin-bottom: var(--spacing-md);">Our Academic Programs</h2>
+            <p style="max-width: 700px; margin: 0 auto var(--spacing-lg); color: var(--text-light);">We provide a structured and nurturing environment for students across all levels of schooling.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card" style="border: 1px solid #eee; border-radius: 15px;">
+                    <h4 style="color: var(--accent-gold);">Junior Wing</h4>
+                    <p>Playgroup, Nursery, Prep</p>
+                    <p style="margin-top: 10px; font-size: 0.9rem;">Focusing on play-based learning and social development.</p>
+                </div>
+                <div class="feature-card" style="border: 1px solid #eee; border-radius: 15px;">
+                    <h4 style="color: var(--accent-gold);">Primary Wing</h4>
+                    <p>Class 1 to Class 5</p>
+                    <p style="margin-top: 10px; font-size: 0.9rem;">Strong foundation in core subjects and creative arts.</p>
+                </div>
+                <div class="feature-card" style="border: 1px solid #eee; border-radius: 15px;">
+                    <h4 style="color: var(--accent-gold);">Senior Wing</h4>
+                    <p>Class 6 to Class 10</p>
+                    <p style="margin-top: 10px; font-size: 0.9rem;">Advanced curriculum preparing students for higher education.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Form Section -->
+    <section class="section admission-section" id="admissions">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+                <h2>Online Admission Form</h2>
+                <p>Please fill out the form below to apply for admission. Our team will contact you shortly.</p>
+            </div>
+            
+            <div class="form-container glass">
+                <form id="admissionForm">
+                    <h4 style="margin-bottom: 20px; border-bottom: 2px solid var(--accent-gold); display: inline-block;">Student Information</h4>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required placeholder="Enter student's first name">
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required placeholder="Enter student's last name">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="dob">Date of Birth *</label>
+                            <input type="date" id="dob" name="dob" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="gender">Gender *</label>
+                            <select id="gender" name="gender" required>
+                                <option value="">Select Gender</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="class">Applying for Class *</label>
+                            <select id="class" name="class" required>
+                                <option value="">Select Class</option>
+                                <option value="playgroup">Playgroup</option>
+                                <option value="nursery">Nursery</option>
+                                <option value="prep">Prep</option>
+                                <option value="1">Class 1</option>
+                                <option value="2">Class 2</option>
+                                <option value="3">Class 3</option>
+                                <option value="4">Class 4</option>
+                                <option value="5">Class 5</option>
+                                <option value="6">Class 6</option>
+                                <option value="7">Class 7</option>
+                                <option value="8">Class 8</option>
+                                <option value="9">Class 9</option>
+                                <option value="10">Class 10</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="prevSchool">Previous School (if any)</label>
+                            <input type="text" id="prevSchool" name="prevSchool" placeholder="Name of previous school">
+                        </div>
+                    </div>
+
+                    <h4 style="margin: 30px 0 20px; border-bottom: 2px solid var(--accent-gold); display: inline-block;">Parent/Guardian Information</h4>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="parentName">Parent/Guardian Name *</label>
+                            <input type="text" id="parentName" name="parentName" required placeholder="Full name of parent/guardian">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Contact Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="e.g. 0300-1234567">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Residential Address *</label>
+                        <textarea id="address" name="address" rows="3" required placeholder="Enter full home address"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 15px;">Submit Admission Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">ST. EXCELLENCE</div>
+                    <p style="opacity: 0.8;">Nurturing young minds to achieve excellence in every sphere of life. Our mission is to provide quality education that empowers and inspires.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footerlinks">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#academics">Academics</a></li>
+                        <li><a href="#admissions">Admissions</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact Us</h4>
+                    <ul class="footerlinks">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px; color: var(--accent-gold);"></i> 123 Education St, Knowledge City</li>
+                        <li><i class="fas fa-phone" style="margin-right: 10px; color: var(--accent-gold);"></i> +92 300 0000000</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px; color: var(--accent-gold);"></i> info@stexcellence.edu.pk</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 St. Excellence Academy. All rights reserved. 
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
